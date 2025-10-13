@@ -1,0 +1,10 @@
+{
+  "mappings": [
+    "/content/New-EDS/*",
+    "/content/New-EDS/configuration/:/.helix/config.json",
+    "/content/New-EDS/metadata/:/metadata.json"
+  ],
+  "includes": [
+    "/content/New-EDS/"
+  ]
+}
