@@ -1,7 +1,6 @@
 mountpoints:
   /:
-    url: https://https://author-p154556-e1691202.adobeaemcloud.com/bin/franklin.delivery/manakaharish92-beep/New-EDS/main
-
+    url: https://https://author-p154556-e1691202.adobeaemcloud.com/
     type: markup
 
 folders:
