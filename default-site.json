@@ -1,89 +1,73 @@
 {
   "version": 1,
   "code": {
-    "owner": "{ORG}",
-    "repo": "{REPO}",
+    "owner": "manakaharish92-beep",
+    "repo": "New-EDS",
     "source": {
       "type": "github",
-      "url": "https://github.com/{ORG}/{REPO}"
+      "url": "https://github.com/manakaharish92-beep/New-EDS"
     }
   },
   "content": {
     "source": {
-      "url": "{CONTENT_SOURCE}",
-      "type": "onedrive"
+      "url": "https://author-p154556-e1691202.adobeaemcloud.com/bin/franklin.delivery/manakaharish92-beep/New-EDS/main",
+      "type": "markup"
     }
   },
   "folders": {
-    "/products/": "/products/default"
+    "/content/New-EDS/": "/content/New-EDS/"
   },
   "cdn": {
     "live": {
-      "host": "main--{SITE}--{ORG}.aem.live"
+      "host": "main--new-eds--manakaharish92-beep.aem.live"
     },
     "preview": {
-      "host": "main--{SITE}--{ORG}.aem.page"
+      "host": "main--new-eds--manakaharish92-beep.aem.page"
     }
   },
   "headers": {},
   "public": {
     "default": {
-      "commerce-core-endpoint": "{ENDPOINT}",
-      "commerce-endpoint": "{CS_ENDPOINT}",
+      "commerce-core-endpoint": "",
+      "commerce-endpoint": "",
       "headers": {
         "all": {
           "Store": "default"
         },
-        "cs": {
-          "Magento-Customer-Group": "b6589fc6ab0dc82cf12099d1c2d40ab994e8410c",
-          "Magento-Store-Code": "{STORE_CODE}",
-          "Magento-Store-View-Code": "{STORE_VIEW_CODE}",
-          "Magento-Website-Code": "{WEBSITE_CODE}",
-          "x-api-key": "{COMMERCE_API_KEY}",
-          "Magento-Environment-Id": "{COMMERCE_ENVIRONMENT_ID}"
-        }
+        "cs": {}
       },
       "analytics": {
         "base-currency-code": "USD",
         "environment": "Production",
-        "store-id": "{STORE_ID}",
+        "store-id": "1",
         "store-name": "Main Website Store",
-        "store-url": "{DOMAIN}",
-        "store-view-id": "{STORE_VIEW_ID}",
+        "store-url": "https://main--new-eds--manakaharish92-beep.aem.live",
+        "store-view-id": "1",
         "store-view-name": "Default Store View",
-        "website-id": "{WEBSITE_ID}",
+        "website-id": "1",
         "website-name": "Main Website"
-      },
-      "plugins": {
-        "picker": {
-           "rootCategory": "2"
-         }
       }
     }
   },
   "robots": {
-    "txt": "User-agent: *\nAllow: /\nDisallow: /drafts/\nDisallow: /enrichment/\nDisallow: /tools/\nDisallow: /plugins/experimentation/\n\nSitemap: https://{DOMAIN}/sitemap-index.xml"
+    "txt": "User-agent: *\nAllow: /\nDisallow: /drafts/\nDisallow: /enrichment/\nDisallow: /tools/\nDisallow: /plugins/experimentation/\n\nSitemap: https://main--new-eds--manakaharish92-beep.aem.live/sitemap-index.xml"
   },
   "sidekick": {
-    "project": "Boilerplate",
+    "project": "New-EDS",
     "plugins": [
       {
         "id": "cif",
         "title": "Commerce",
-        "environments": [
-          "edit"
-        ],
-        "url": "https://main--{SITE}--{ORG}.aem.live/tools/picker/dist/index.html",
+        "environments": ["edit"],
+        "url": "https://main--new-eds--manakaharish92-beep.aem.live/tools/picker/dist/index.html",
         "isPalette": true,
         "paletteRect": "top: 54px; left: 5px; bottom: 5px; width: 300px; height: calc(100% - 59px); border-radius: var(--hlx-sk-button-border-radius); overflow: hidden; resize: horizontal;"
       },
       {
         "id": "personalisation",
         "title": "Personalisation",
-        "environments": [
-          "edit"
-        ],
-        "url": "https://main--{SITE}--{ORG}.aem.live/tools/segments/dist/index.html",
+        "environments": ["edit"],
+        "url": "https://main--new-eds--manakaharish92-beep.aem.live/tools/segments/dist/index.html",
         "isPalette": true,
         "paletteRect": "top: 54px; left: 5px; bottom: 5px; width: 300px; height: calc(100% - 59px); border-radius: var(--hlx-sk-button-border-radius); overflow: hidden; resize: horizontal;"
       }
@@ -93,7 +77,7 @@
     "admin": {
       "role": {
         "config_admin": [
-          "{ADMIN_USER_EMAIL}"
+          "YOUR_ADOBE_ID_EMAIL@adobe.com"
         ]
       },
       "requireAuth": "auto"
